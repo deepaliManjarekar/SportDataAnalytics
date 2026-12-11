@@ -1,0 +1,34 @@
+.player-card{
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin: 16px;
+    border-radius: 8px;
+    min-height: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  
+    background-color: #ccc;
+    border-color: aquamarine;
+    transition: transform 0.5s;
+}
+.player-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.player-card-container{
+    display: inline-flex;
+    flex-wrap: wrap;
+    
+    justify-content: center;
+    gap: 16px;
+}
+.label {
+    font-weight: bold;
+}
+.badge{
+    display: inline-block;
+    padding: 4px 8px;
+    background-color: gold;
+    color: black;
+    border-radius: 50px;
+    font-weight: bold;
+    font-style: italic;
+}

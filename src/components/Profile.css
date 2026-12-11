@@ -1,0 +1,14 @@
+.profile-container{
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    bottom: 20px;
+    
+    text-align: left;
+}
+
+.profile-container:hover{
+    background-color: #e0e0e0;
+    transition: background-color 0.3s ease;
+}
