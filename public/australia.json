@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Pat Cummins",
+        "role": "Bowler",
+        "team": "Australia"
+    },
+    {
+        "id": 2,
+        "name": "Steve Smith",
+        "role": "Batsman",
+        "team": "Australia"
+    },
+    {
+        "id": 3,
+        "name": "Travis Head",
+        "role": "Batsman",
+        "team": "Australia"
+    },
+    {
+        "id": 4,
+        "name": "Glenn Maxwell",
+        "role": "All-rounder",
+        "team": "Australia"
+    },
+    {
+        "id": 5,
+        "name": "Mitchell Starc",
+        "role": "Bowler",
+        "team": "Australia"
+    }
+]
